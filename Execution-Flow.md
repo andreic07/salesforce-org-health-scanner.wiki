@@ -93,7 +93,11 @@ User Input → Authentication → API Calls → Checks → Output
 ~~~
 ---
 
-<img width="1800" height="215" alt="image" src="https://github.com/user-attachments/assets/b00d6402-0f08-4375-a32a-7f95719cca69" />
+## Execution Flow
+
+The diagram below illustrates how the application processes data from user input to final output.
+
+![Execution Flow](https://github.com/user-attachments/assets/b00d6402-0f08-4375-a32a-7f95719cca69)
 
 ---
 
