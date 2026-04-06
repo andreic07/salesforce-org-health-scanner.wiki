@@ -93,7 +93,7 @@ User Input → Authentication → API Calls → Checks → Output
 ~~~
 ---
 
-<img width="1699" height="215" alt="image" src="https://github.com/user-attachments/assets/b00d6402-0f08-4375-a32a-7f95719cca69" />
+<img width="1800" height="215" alt="image" src="https://github.com/user-attachments/assets/b00d6402-0f08-4375-a32a-7f95719cca69" />
 
 ---
 
