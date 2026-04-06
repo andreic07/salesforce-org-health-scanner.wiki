@@ -93,7 +93,7 @@ User Input → Authentication → API Calls → Checks → Output
 ~~~
 ---
 
-## Execution Flow
+## Execution Flow - Figma Diagram
 
 The diagram below illustrates how the application processes data from user input to final output.
 
